@@ -1,7 +1,0 @@
-c_stdlib_version:              # [osx and x86_64]
-  - 10.14                      # [osx and x86_64]
-r_base:
-  # Still need an R 4.3 build for linux-64
-  - 4.3    # [linux and x86_64]
-  - 4.4
-  - 4.5
